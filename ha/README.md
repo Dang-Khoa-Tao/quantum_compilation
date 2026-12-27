@@ -103,35 +103,13 @@ Circuit time and total error are measured after neighbouring gates were cancelle
 | Quantum chips (models) | 4×4 parts of IBM Phoenix, Berlin, and Nighthawk. Link errors, gate times, T1 and T2 come from the calibration snapshots in `qiskit-ibm-runtime` 0.53.0 |
 | Simulation | Qiskit 2.6.3, Qiskit Aer 0.18.4. Nothing ran on real quantum hardware |
 
-## Why fewer added gates give a smaller gain in error
-
-Average over the 9 large circuits and the three chips:
-
-| | SABRE | HA links | Change |
-|---|---|---|---|
-| Original CNOTs | 1,806 | 1,806 | |
-| + added gates | 3,120 | 2,170 | **−30%** |
-| − cancelled gates | 576 | 197 | |
-| = final circuit | 4,350 | 3,780 | **−13%** |
-| Total error | | | **−9%** |
-
-One reason is that SWAPs cancel more often with their neighbours than Bridges:
-
-<img src="images/swap_cancellation.png" width="640" alt="A SWAP after a CNOT on the same pair costs only one extra CNOT">
-
-If a SWAP comes right after a CNOT on the same pair of qubits, two CNOTs cancel, so the SWAP costs only **1** extra CNOT, not 3. A Bridge starts on another pair, so in this case nothing cancels. (A Bridge can cancel too, for example with $g_4$ in the animation, but this happens less often.)
-
-That the cost of a SWAP is not always 3 was shown by **NASSC**, a routing method that uses this effect in its score:
-
-> J. Liu, P. Li, and H. Zhou, "Not All SWAPs Have the Same Cost: A Case for Optimization-Aware Qubit Routing," 2022. [arXiv:2205.10596](https://arxiv.org/abs/2205.10596)
-
 ## Conclusion
 
 1. **HA is better than SABRE for Toffoli circuits, small and large.** HA error has a lower total error in 40 of 42 cases (14 circuits × 3 chips).
 2. **HA is worse for QFT and Ising circuits.** HA error wins in only 2 of 18 cases. There, a qubit should move on to new partners, and a Bridge does not move it.
 3. **The type of circuit matters more than its size.** In Toffoli circuits, the CNOTs go around a triangle of three qubits, so a SWAP that helps one gate often hurts the next one.
 4. **The Bridge saves gates, and the error and time tables choose better links.** They work best together: on small circuits, the total error falls by 13% with links only, and by 25% with the error table.
-5. **The number of added gates exaggerates the gain**, because it ignores the original gates, the cancelled gates, and the quality of the links.
+5. **The number of added gates is not enough to compare two methods.** On large circuits, HA links adds 30% fewer gates than SABRE, but its total error is only 9% lower.
 6. **There is no clear winner between the error table, the time table, or all three.**
 
 **Limits.** Crosstalk and readout error are not included. Only the small circuits were simulated. For the others, the total error is a prediction. On the small circuits, prediction and simulation agree well (correlation 0.99).
@@ -171,12 +149,5 @@ python compare_all.py      # results 2, about 15 minutes
   title  = {A Hardware-Aware Heuristic for the Qubit Mapping Problem in the {NISQ} Era},
   year   = {2020},
   note   = {arXiv:2010.03397}
-}
-
-@misc{liu2022not,
-  author = {Liu, Ji and Li, Peiyi and Zhou, Huiyang},
-  title  = {Not All {SWAPs} Have the Same Cost: A Case for Optimization-Aware Qubit Routing},
-  year   = {2022},
-  note   = {arXiv:2205.10596}
 }
 ```
