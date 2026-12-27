@@ -1,0 +1,301 @@
+chip,type,name,method,added,cz,time,loss,fidelity
+Phoenix,small,4mod5-v1_22,SABRE,13.3,21.5,2251,0.1283,0.8977
+Phoenix,small,4mod5-v1_22,HA links,7.9,18.7,2173,0.1134,0.9079
+Phoenix,small,4mod5-v1_22,HA error,8.8,19.6,2166,0.0903,0.9271
+Phoenix,small,4mod5-v1_22,HA time,8.0,18.6,2118,0.1042,0.9144
+Phoenix,small,4mod5-v1_22,HA all,9.0,19.6,2161,0.0953,0.9239
+Phoenix,small,mod5mils_65,SABRE,22.8,34.0,3811,0.2166,0.8402
+Phoenix,small,mod5mils_65,HA links,13.8,29.6,3418,0.1882,0.8576
+Phoenix,small,mod5mils_65,HA error,14.7,29.9,3468,0.1632,0.8784
+Phoenix,small,mod5mils_65,HA time,13.8,29.6,3353,0.1749,0.8678
+Phoenix,small,mod5mils_65,HA all,14.6,29.9,3407,0.1601,0.8798
+Phoenix,small,alu-v0_27,SABRE,20.8,34.6,3390,0.2294,0.8286
+Phoenix,small,alu-v0_27,HA links,16.4,31.7,3190,0.2205,0.8344
+Phoenix,small,alu-v0_27,HA error,18.2,33.5,3304,0.1858,0.8603
+Phoenix,small,alu-v0_27,HA time,16.6,32.0,2994,0.1954,0.8536
+Phoenix,small,alu-v0_27,HA all,17.6,32.5,3214,0.1934,0.856
+Phoenix,small,decod24-v2_43,SABRE,35.5,49.9,5431,0.2998,0.7912
+Phoenix,small,decod24-v2_43,HA links,18.0,40.0,4644,0.2375,0.8246
+Phoenix,small,decod24-v2_43,HA error,18.0,40.0,4610,0.1771,0.8592
+Phoenix,small,decod24-v2_43,HA time,18.0,40.0,4539,0.2206,0.8342
+Phoenix,small,decod24-v2_43,HA all,18.0,40.0,4593,0.1898,0.8521
+Phoenix,small,4gt13_92,SABRE,42.8,64.9,6263,0.3968,0.7275
+Phoenix,small,4gt13_92,HA links,27.3,56.0,5773,0.3683,0.7449
+Phoenix,small,4gt13_92,HA error,27.0,55.0,5593,0.2737,0.7986
+Phoenix,small,4gt13_92,HA time,27.1,55.9,5636,0.3456,0.7571
+Phoenix,small,4gt13_92,HA all,26.4,54.6,5574,0.2898,0.7918
+Phoenix,sim,ising_model_10,SABRE,12.4,102.5,5295,0.665,
+Phoenix,sim,ising_model_10,HA links,22.1,111.8,5962,0.735,
+Phoenix,sim,ising_model_10,HA error,33.0,122.1,6892,0.7589,
+Phoenix,sim,ising_model_10,HA time,22.0,111.5,6106,0.7097,
+Phoenix,sim,ising_model_10,HA all,30.9,120.0,6712,0.7375,
+Phoenix,sim,ising_model_13,SABRE,21.9,141.6,6330,0.9594,
+Phoenix,sim,ising_model_13,HA links,27.6,147.5,6888,1.0429,
+Phoenix,sim,ising_model_13,HA error,41.4,160.1,7966,1.0485,
+Phoenix,sim,ising_model_13,HA time,33.1,152.8,7587,1.0483,
+Phoenix,sim,ising_model_13,HA all,44.9,163.3,8396,1.1012,
+Phoenix,sim,ising_model_16,SABRE,31.1,180.3,6722,1.1574,
+Phoenix,sim,ising_model_16,HA links,35.0,184.4,7904,1.3118,
+Phoenix,sim,ising_model_16,HA error,50.0,198.3,8949,1.3513,
+Phoenix,sim,ising_model_16,HA time,39.5,187.8,8221,1.3023,
+Phoenix,sim,ising_model_16,HA all,53.0,202.0,9116,1.364,
+Phoenix,qft,qft_10,SABRE,75.0,150.8,11425,1.1085,
+Phoenix,qft,qft_10,HA links,87.8,166.2,13425,1.2632,
+Phoenix,qft,qft_10,HA error,104.3,183.8,14940,1.2804,
+Phoenix,qft,qft_10,HA time,89.1,167.3,13269,1.2276,
+Phoenix,qft,qft_10,HA all,100.1,179.7,14467,1.2534,
+Phoenix,qft,qft_13,SABRE,146.2,278.2,18251,2.1203,
+Phoenix,qft,qft_13,HA links,168.3,303.9,20845,2.348,
+Phoenix,qft,qft_13,HA error,194.4,327.8,22250,2.4623,
+Phoenix,qft,qft_13,HA time,168.8,306.9,21770,2.4056,
+Phoenix,qft,qft_13,HA all,186.4,321.6,22111,2.4545,
+Phoenix,qft,qft_16,SABRE,237.0,429.4,23564,3.2629,
+Phoenix,qft,qft_16,HA links,270.1,470.3,28533,3.8325,
+Phoenix,qft,qft_16,HA error,312.4,514.5,31724,4.106,
+Phoenix,qft,qft_16,HA time,275.5,478.0,29186,3.8136,
+Phoenix,qft,qft_16,HA all,317.3,522.7,32213,4.0818,
+Phoenix,large,rd84_142,SABRE,259.6,361.8,24385,2.8089,
+Phoenix,large,rd84_142,HA links,193.8,329.9,23924,2.67,
+Phoenix,large,rd84_142,HA error,196.8,334.6,24136,2.4664,
+Phoenix,large,rd84_142,HA time,195.5,332.2,22751,2.4307,
+Phoenix,large,rd84_142,HA all,199.9,338.8,24556,2.447,
+Phoenix,large,z4_268,SABRE,2309.4,3186.0,291038,32.3799,
+Phoenix,large,z4_268,HA links,1588.8,2799.0,260749,26.9104,
+Phoenix,large,z4_268,HA error,1746.0,2909.6,276958,28.7292,
+Phoenix,large,z4_268,HA time,1642.8,2839.0,264044,28.9427,
+Phoenix,large,z4_268,HA all,1664.4,2856.8,265443,25.5903,
+Phoenix,large,radd_250,SABRE,2454.0,3403.8,312001,37.2923,
+Phoenix,large,radd_250,HA links,1744.2,3005.8,292315,36.1411,
+Phoenix,large,radd_250,HA error,1800.6,3049.2,302590,33.5641,
+Phoenix,large,radd_250,HA time,1738.8,2976.8,282080,34.5505,
+Phoenix,large,radd_250,HA all,1873.2,3104.6,289768,31.2636,
+Phoenix,large,adr4_197,SABRE,2629.2,3649.2,320039,38.7861,
+Phoenix,large,adr4_197,HA links,1887.6,3232.8,301178,36.9802,
+Phoenix,large,adr4_197,HA error,2042.4,3345.6,315088,35.1296,
+Phoenix,large,adr4_197,HA time,1799.4,3171.4,289154,34.2804,
+Phoenix,large,adr4_197,HA all,1907.4,3245.0,303653,34.1108,
+Phoenix,large,sym6_145,SABRE,2800.8,3931.4,381686,33.9933,
+Phoenix,large,sym6_145,HA links,1785.0,3340.6,351014,30.6645,
+Phoenix,large,sym6_145,HA error,1869.0,3391.8,354461,27.3854,
+Phoenix,large,sym6_145,HA time,1870.8,3428.6,340236,30.2066,
+Phoenix,large,sym6_145,HA all,1866.0,3421.2,349790,24.8807,
+Phoenix,large,misex1_241,SABRE,3578.4,4962.0,466623,58.4605,
+Phoenix,large,misex1_241,HA links,2280.6,4145.0,409888,49.8628,
+Phoenix,large,misex1_241,HA error,2385.0,4205.4,418410,46.7034,
+Phoenix,large,misex1_241,HA time,2354.4,4185.0,412657,49.2502,
+Phoenix,large,misex1_241,HA all,2331.0,4173.6,408858,47.051,
+Phoenix,large,rd73_252,SABRE,3983.4,5585.6,505794,54.442,
+Phoenix,large,rd73_252,HA links,2819.4,4907.2,479038,53.1901,
+Phoenix,large,rd73_252,HA error,2906.4,4951.4,481606,49.3959,
+Phoenix,large,rd73_252,HA time,2770.8,4877.4,452852,44.3305,
+Phoenix,large,rd73_252,HA all,2919.0,4967.6,479782,47.259,
+Phoenix,large,cycle10_2_110,SABRE,4530.0,6274.4,595407,71.0678,
+Phoenix,large,cycle10_2_110,HA links,3209.4,5595.4,546156,62.2699,
+Phoenix,large,cycle10_2_110,HA error,3529.8,5843.4,568139,58.217,
+Phoenix,large,cycle10_2_110,HA time,3288.0,5674.4,527330,62.5727,
+Phoenix,large,cycle10_2_110,HA all,3483.0,5797.0,555281,60.5557,
+Phoenix,large,square_root_7,SABRE,5532.6,7792.8,702124,95.8367,
+Phoenix,large,square_root_7,HA links,4025.4,6659.8,569280,76.9841,
+Phoenix,large,square_root_7,HA error,4171.2,6771.2,589662,76.3201,
+Phoenix,large,square_root_7,HA time,4071.6,6704.0,564070,75.8862,
+Phoenix,large,square_root_7,HA all,4072.2,6648.8,571582,72.883,
+Berlin,small,4mod5-v1_22,SABRE,13.3,21.5,2136,0.1116,0.9126
+Berlin,small,4mod5-v1_22,HA links,7.9,18.7,2063,0.093,0.9269
+Berlin,small,4mod5-v1_22,HA error,9.5,19.8,2123,0.0872,0.9304
+Berlin,small,4mod5-v1_22,HA time,8.1,18.8,1989,0.0786,0.9404
+Berlin,small,4mod5-v1_22,HA all,8.7,19.2,2053,0.095,0.9267
+Berlin,small,mod5mils_65,SABRE,22.8,34.0,3643,0.2528,0.8285
+Berlin,small,mod5mils_65,HA links,13.8,29.6,3258,0.1967,0.8591
+Berlin,small,mod5mils_65,HA error,15.2,30.4,3224,0.1744,0.8746
+Berlin,small,mod5mils_65,HA time,14.6,30.3,3216,0.1512,0.8884
+Berlin,small,mod5mils_65,HA all,15.2,30.2,3163,0.1468,0.8905
+Berlin,small,alu-v0_27,SABRE,20.8,34.6,3289,0.2733,0.8106
+Berlin,small,alu-v0_27,HA links,16.4,31.7,2990,0.2958,0.7927
+Berlin,small,alu-v0_27,HA error,17.5,33.1,3288,0.2809,0.8089
+Berlin,small,alu-v0_27,HA time,17.5,33.2,3079,0.2282,0.8401
+Berlin,small,alu-v0_27,HA all,17.6,33.3,3146,0.2634,0.8201
+Berlin,small,decod24-v2_43,SABRE,35.5,49.9,5327,0.4299,0.7651
+Berlin,small,decod24-v2_43,HA links,18.0,40.0,4496,0.2962,0.8156
+Berlin,small,decod24-v2_43,HA error,18.1,40.0,4396,0.1825,0.8771
+Berlin,small,decod24-v2_43,HA time,18.7,40.4,4274,0.2138,0.8525
+Berlin,small,decod24-v2_43,HA all,18.0,40.0,4328,0.1541,0.8873
+Berlin,small,4gt13_92,SABRE,42.8,64.9,6316,0.4662,0.7279
+Berlin,small,4gt13_92,HA links,27.3,56.0,5689,0.4069,0.7479
+Berlin,small,4gt13_92,HA error,28.0,56.0,5586,0.43,0.7462
+Berlin,small,4gt13_92,HA time,26.2,55.2,5293,0.2451,0.8247
+Berlin,small,4gt13_92,HA all,26.6,55.1,5418,0.3651,0.7817
+Berlin,sim,ising_model_10,SABRE,12.4,102.5,4971,0.7991,
+Berlin,sim,ising_model_10,HA links,22.1,111.8,5607,1.0357,
+Berlin,sim,ising_model_10,HA error,34.5,123.6,7221,0.9087,
+Berlin,sim,ising_model_10,HA time,26.4,115.9,5909,0.7267,
+Berlin,sim,ising_model_10,HA all,33.1,122.1,6764,0.748,
+Berlin,sim,ising_model_13,SABRE,21.9,141.6,5815,1.0967,
+Berlin,sim,ising_model_13,HA links,27.6,147.5,6484,1.0773,
+Berlin,sim,ising_model_13,HA error,41.3,159.6,7685,1.0488,
+Berlin,sim,ising_model_13,HA time,38.0,157.2,7117,0.7982,
+Berlin,sim,ising_model_13,HA all,40.6,159.3,7743,0.9677,
+Berlin,sim,ising_model_16,SABRE,31.1,180.3,6410,1.0751,
+Berlin,sim,ising_model_16,HA links,35.0,184.4,7531,1.2467,
+Berlin,sim,ising_model_16,HA error,58.3,206.1,8854,1.1833,
+Berlin,sim,ising_model_16,HA time,43.3,192.3,8510,1.0806,
+Berlin,sim,ising_model_16,HA all,58.6,206.9,9068,1.3877,
+Berlin,qft,qft_10,SABRE,75.0,150.8,10909,1.3291,
+Berlin,qft,qft_10,HA links,87.8,166.2,13069,1.3802,
+Berlin,qft,qft_10,HA error,105.2,183.9,14451,1.1858,
+Berlin,qft,qft_10,HA time,99.9,179.2,13977,1.3825,
+Berlin,qft,qft_10,HA all,99.5,179.8,13935,1.1876,
+Berlin,qft,qft_13,SABRE,146.2,278.2,17755,2.2444,
+Berlin,qft,qft_13,HA links,168.3,303.9,20327,2.6926,
+Berlin,qft,qft_13,HA error,197.6,333.1,23125,2.5232,
+Berlin,qft,qft_13,HA time,176.5,311.9,20805,2.2442,
+Berlin,qft,qft_13,HA all,194.9,331.1,22638,2.3699,
+Berlin,qft,qft_16,SABRE,237.0,429.4,22454,3.4365,
+Berlin,qft,qft_16,HA links,270.1,470.3,27303,3.8108,
+Berlin,qft,qft_16,HA error,327.8,529.7,30721,3.7667,
+Berlin,qft,qft_16,HA time,283.1,486.5,29099,3.5522,
+Berlin,qft,qft_16,HA all,307.8,509.1,29911,3.8847,
+Berlin,large,rd84_142,SABRE,259.6,361.8,23681,2.5528,
+Berlin,large,rd84_142,HA links,193.8,329.9,22675,2.6972,
+Berlin,large,rd84_142,HA error,202.1,341.1,24086,2.091,
+Berlin,large,rd84_142,HA time,192.9,331.1,22173,2.0021,
+Berlin,large,rd84_142,HA all,192.1,331.9,22987,1.9064,
+Berlin,large,z4_268,SABRE,2309.4,3186.0,285876,31.6523,
+Berlin,large,z4_268,HA links,1588.8,2799.0,261049,26.7652,
+Berlin,large,z4_268,HA error,1651.2,2853.8,263038,21.3559,
+Berlin,large,z4_268,HA time,1606.8,2819.4,250593,13.7613,
+Berlin,large,z4_268,HA all,1693.8,2890.0,261566,21.7568,
+Berlin,large,radd_250,SABRE,2454.0,3403.8,302954,31.7128,
+Berlin,large,radd_250,HA links,1744.2,3005.8,279377,26.6196,
+Berlin,large,radd_250,HA error,1756.8,3009.8,278237,28.1384,
+Berlin,large,radd_250,HA time,1666.8,2945.6,271208,23.0481,
+Berlin,large,radd_250,HA all,1720.2,2980.0,274191,26.6984,
+Berlin,large,adr4_197,SABRE,2629.2,3649.2,323218,30.4493,
+Berlin,large,adr4_197,HA links,1887.6,3232.8,293252,31.3789,
+Berlin,large,adr4_197,HA error,1917.6,3250.0,295747,23.2632,
+Berlin,large,adr4_197,HA time,1818.0,3173.4,283218,23.6117,
+Berlin,large,adr4_197,HA all,1897.8,3244.6,295419,26.5213,
+Berlin,large,sym6_145,SABRE,2800.8,3931.4,385225,21.6194,
+Berlin,large,sym6_145,HA links,1785.0,3340.6,344502,30.9363,
+Berlin,large,sym6_145,HA error,1784.4,3345.0,326962,22.7808,
+Berlin,large,sym6_145,HA time,1785.0,3340.2,317417,23.0544,
+Berlin,large,sym6_145,HA all,1846.8,3401.4,331484,21.9088,
+Berlin,large,misex1_241,SABRE,3578.4,4962.0,447440,40.0195,
+Berlin,large,misex1_241,HA links,2280.6,4145.0,399631,37.5468,
+Berlin,large,misex1_241,HA error,2416.8,4282.2,399270,31.1773,
+Berlin,large,misex1_241,HA time,2343.0,4209.2,388919,30.3981,
+Berlin,large,misex1_241,HA all,2433.6,4321.0,390726,30.4355,
+Berlin,large,rd73_252,SABRE,3983.4,5585.6,502594,39.3602,
+Berlin,large,rd73_252,HA links,2819.4,4907.2,458358,39.5133,
+Berlin,large,rd73_252,HA error,2858.4,4931.8,459297,36.5702,
+Berlin,large,rd73_252,HA time,2834.4,4903.0,451664,34.695,
+Berlin,large,rd73_252,HA all,2871.6,4952.4,456838,43.4367,
+Berlin,large,cycle10_2_110,SABRE,4530.0,6274.4,579831,65.9329,
+Berlin,large,cycle10_2_110,HA links,3209.4,5595.4,532681,37.5648,
+Berlin,large,cycle10_2_110,HA error,3338.4,5707.0,530857,47.3019,
+Berlin,large,cycle10_2_110,HA time,3268.2,5626.8,511883,39.5641,
+Berlin,large,cycle10_2_110,HA all,3336.6,5705.2,527942,46.7317,
+Berlin,large,square_root_7,SABRE,5532.6,7792.8,676426,73.0945,
+Berlin,large,square_root_7,HA links,4025.4,6659.8,550377,67.0346,
+Berlin,large,square_root_7,HA error,3933.6,6527.4,553631,55.0482,
+Berlin,large,square_root_7,HA time,4033.2,6679.6,542228,46.4243,
+Berlin,large,square_root_7,HA all,4045.2,6634.2,546430,49.9174,
+Nighthawk,small,4mod5-v1_22,SABRE,13.3,21.5,1960,0.0896,0.9257
+Nighthawk,small,4mod5-v1_22,HA links,7.9,18.7,1887,0.0787,0.9338
+Nighthawk,small,4mod5-v1_22,HA error,9.3,19.5,1992,0.0739,0.9361
+Nighthawk,small,4mod5-v1_22,HA time,7.9,18.7,1887,0.0787,0.9338
+Nighthawk,small,4mod5-v1_22,HA all,8.9,19.3,1955,0.0744,0.9369
+Nighthawk,small,mod5mils_65,SABRE,22.8,34.0,3313,0.1467,0.8859
+Nighthawk,small,mod5mils_65,HA links,13.8,29.6,3009,0.1284,0.8967
+Nighthawk,small,mod5mils_65,HA error,15.6,30.7,3112,0.1131,0.9089
+Nighthawk,small,mod5mils_65,HA time,13.8,29.6,3009,0.1284,0.8967
+Nighthawk,small,mod5mils_65,HA all,15.1,30.3,3073,0.118,0.9053
+Nighthawk,small,alu-v0_27,SABRE,20.8,34.6,2993,0.1568,0.8774
+Nighthawk,small,alu-v0_27,HA links,16.4,31.7,2725,0.1338,0.8949
+Nighthawk,small,alu-v0_27,HA error,18.3,34.4,3123,0.1307,0.8919
+Nighthawk,small,alu-v0_27,HA time,16.4,31.7,2725,0.1338,0.8949
+Nighthawk,small,alu-v0_27,HA all,17.9,34.0,3046,0.1315,0.8929
+Nighthawk,small,decod24-v2_43,SABRE,35.5,49.9,4777,0.2047,0.848
+Nighthawk,small,decod24-v2_43,HA links,18.0,40.0,4134,0.1673,0.8701
+Nighthawk,small,decod24-v2_43,HA error,18.2,40.2,4151,0.1355,0.8898
+Nighthawk,small,decod24-v2_43,HA time,18.0,40.0,4134,0.1673,0.8701
+Nighthawk,small,decod24-v2_43,HA all,18.1,40.1,4150,0.1391,0.8867
+Nighthawk,small,4gt13_92,SABRE,42.8,64.9,5655,0.2908,0.7897
+Nighthawk,small,4gt13_92,HA links,27.3,56.0,5135,0.2506,0.8163
+Nighthawk,small,4gt13_92,HA error,28.8,56.5,5282,0.2235,0.8339
+Nighthawk,small,4gt13_92,HA time,27.3,56.0,5135,0.2506,0.8163
+Nighthawk,small,4gt13_92,HA all,26.6,54.9,5136,0.2247,0.8344
+Nighthawk,sim,ising_model_10,SABRE,12.4,102.5,4425,0.4727,
+Nighthawk,sim,ising_model_10,HA links,22.1,111.8,5063,0.5365,
+Nighthawk,sim,ising_model_10,HA error,28.7,117.5,5891,0.5302,
+Nighthawk,sim,ising_model_10,HA time,22.1,111.8,5063,0.5365,
+Nighthawk,sim,ising_model_10,HA all,24.2,113.5,5737,0.5243,
+Nighthawk,sim,ising_model_13,SABRE,21.9,141.6,5190,0.6747,
+Nighthawk,sim,ising_model_13,HA links,27.6,147.5,5697,0.7248,
+Nighthawk,sim,ising_model_13,HA error,45.5,163.7,7322,0.8127,
+Nighthawk,sim,ising_model_13,HA time,27.6,147.5,5697,0.7248,
+Nighthawk,sim,ising_model_13,HA all,39.1,158.0,7245,0.7944,
+Nighthawk,sim,ising_model_16,SABRE,31.1,180.3,5700,0.8785,
+Nighthawk,sim,ising_model_16,HA links,35.0,184.4,6729,0.9606,
+Nighthawk,sim,ising_model_16,HA error,48.8,197.7,7890,1.0317,
+Nighthawk,sim,ising_model_16,HA time,35.0,184.4,6729,0.9606,
+Nighthawk,sim,ising_model_16,HA all,48.9,198.1,7998,1.0462,
+Nighthawk,qft,qft_10,SABRE,75.0,150.8,10151,0.746,
+Nighthawk,qft,qft_10,HA links,87.8,166.2,12033,0.862,
+Nighthawk,qft,qft_10,HA error,110.5,189.4,13504,0.9047,
+Nighthawk,qft,qft_10,HA time,87.8,166.2,12033,0.862,
+Nighthawk,qft,qft_10,HA all,105.9,184.7,13391,0.8947,
+Nighthawk,qft,qft_13,SABRE,146.2,278.2,16281,1.5102,
+Nighthawk,qft,qft_13,HA links,168.3,303.9,18553,1.6511,
+Nighthawk,qft,qft_13,HA error,195.3,328.4,20870,1.8126,
+Nighthawk,qft,qft_13,HA time,168.3,303.9,18553,1.6511,
+Nighthawk,qft,qft_13,HA all,191.9,327.1,20736,1.7733,
+Nighthawk,qft,qft_16,SABRE,237.0,429.4,20167,2.2803,
+Nighthawk,qft,qft_16,HA links,270.1,470.3,24587,2.6215,
+Nighthawk,qft,qft_16,HA error,321.5,523.4,29131,2.9369,
+Nighthawk,qft,qft_16,HA time,270.1,470.3,24587,2.6215,
+Nighthawk,qft,qft_16,HA all,309.6,511.8,28367,2.9215,
+Nighthawk,large,rd84_142,SABRE,259.6,361.8,21297,1.9373,
+Nighthawk,large,rd84_142,HA links,193.8,329.9,20552,1.7963,
+Nighthawk,large,rd84_142,HA error,197.8,336.9,22390,1.7397,
+Nighthawk,large,rd84_142,HA time,193.8,329.9,20552,1.7963,
+Nighthawk,large,rd84_142,HA all,196.1,334.6,21492,1.6847,
+Nighthawk,large,z4_268,SABRE,2309.4,3186.0,256302,21.7379,
+Nighthawk,large,z4_268,HA links,1588.8,2799.0,235271,18.8145,
+Nighthawk,large,z4_268,HA error,1705.8,2906.2,248715,18.3363,
+Nighthawk,large,z4_268,HA time,1588.8,2799.0,235271,18.8145,
+Nighthawk,large,z4_268,HA all,1692.0,2892.8,245565,17.6337,
+Nighthawk,large,radd_250,SABRE,2454.0,3403.8,276977,24.2329,
+Nighthawk,large,radd_250,HA links,1744.2,3005.8,253922,22.4098,
+Nighthawk,large,radd_250,HA error,1854.0,3105.0,264832,21.889,
+Nighthawk,large,radd_250,HA time,1744.2,3005.8,253922,22.4098,
+Nighthawk,large,radd_250,HA all,1768.8,3012.0,259648,20.0976,
+Nighthawk,large,adr4_197,SABRE,2629.2,3649.2,287312,27.3341,
+Nighthawk,large,adr4_197,HA links,1887.6,3232.8,267253,24.918,
+Nighthawk,large,adr4_197,HA error,1891.2,3237.4,277378,22.2006,
+Nighthawk,large,adr4_197,HA time,1887.6,3232.8,267253,24.918,
+Nighthawk,large,adr4_197,HA all,1995.0,3336.4,278522,21.0012,
+Nighthawk,large,sym6_145,SABRE,2800.8,3931.4,342018,24.0322,
+Nighthawk,large,sym6_145,HA links,1785.0,3340.6,307271,17.3881,
+Nighthawk,large,sym6_145,HA error,1832.4,3394.2,309780,16.266,
+Nighthawk,large,sym6_145,HA time,1785.0,3340.6,307271,17.3881,
+Nighthawk,large,sym6_145,HA all,1814.4,3386.8,310070,17.4103,
+Nighthawk,large,misex1_241,SABRE,3578.4,4962.0,405226,37.5481,
+Nighthawk,large,misex1_241,HA links,2280.6,4145.0,362020,32.1256,
+Nighthawk,large,misex1_241,HA error,2493.6,4337.2,379573,31.8548,
+Nighthawk,large,misex1_241,HA time,2280.6,4145.0,362020,32.1256,
+Nighthawk,large,misex1_241,HA all,2363.4,4249.2,374656,31.6479,
+Nighthawk,large,rd73_252,SABRE,3983.4,5585.6,453522,39.5192,
+Nighthawk,large,rd73_252,HA links,2819.4,4907.2,415168,33.2321,
+Nighthawk,large,rd73_252,HA error,2939.4,4994.8,430835,30.363,
+Nighthawk,large,rd73_252,HA time,2819.4,4907.2,415168,33.2321,
+Nighthawk,large,rd73_252,HA all,2899.8,4967.0,428382,34.5597,
+Nighthawk,large,cycle10_2_110,SABRE,4530.0,6274.4,520652,45.0426,
+Nighthawk,large,cycle10_2_110,HA links,3209.4,5595.4,478149,42.106,
+Nighthawk,large,cycle10_2_110,HA error,3355.8,5713.8,494951,40.2084,
+Nighthawk,large,cycle10_2_110,HA time,3209.4,5595.4,478149,42.106,
+Nighthawk,large,cycle10_2_110,HA all,3279.6,5640.8,488098,40.8125,
+Nighthawk,large,square_root_7,SABRE,5532.6,7792.8,610550,61.1763,
+Nighthawk,large,square_root_7,HA links,4025.4,6659.8,501286,50.7007,
+Nighthawk,large,square_root_7,HA error,4008.0,6511.8,508989,47.7994,
+Nighthawk,large,square_root_7,HA time,4025.4,6659.8,501286,50.7007,
+Nighthawk,large,square_root_7,HA all,4083.6,6643.4,513683,48.5188,
