@@ -159,7 +159,10 @@ def add_frame(ms, title, pi, done, F, output, total, running=(), swap=None, move
               table=None, best=None):
     """Draw one picture and keep it for ms milliseconds."""
     fig = plt.figure(figsize=(11, 6.8))
-    fig.text(0.035, 0.945, title, fontsize=17, weight="bold", va="center", color=DARK)
+    # Name of the method, in every picture
+    fig.text(0.04, 0.945, "SABRE", fontsize=17, weight="bold", va="center", color="white",
+             bbox=dict(boxstyle="round,pad=0.35", facecolor="#5A3E85", edgecolor="none"))
+    fig.text(0.145, 0.945, title, fontsize=16, weight="bold", va="center", color=DARK)
     boxes = [(0.03, 0.50, 0.53, 0.35), (0.03, 0.04, 0.53, 0.35),
              (0.61, 0.47, 0.37, 0.38), (0.61, 0.04, 0.37, 0.35)]    # left, bottom, width, height
     ax = [fig.add_axes(box) for box in boxes]

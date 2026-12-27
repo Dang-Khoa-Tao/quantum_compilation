@@ -46,9 +46,30 @@ else:
     do the SWAP and update π
 ```
 
-## Results: HA against SABRE
+## Results 1: added gates on the benchmark of the paper
 
-20 benchmark circuits on three IBM chips. The bars show the average change against SABRE over many random starts. **Below zero = HA is better.**
+The same 26 circuits, the same chip (IBM Q20 Tokyo, 20 qubits), and the same rules as for [SABRE](../sabre#results): best of 5 attempts, three passes. $\alpha = (1, 0, 0)$, as in Table 4 of the paper, so no error or time data are used here.
+
+<img src="images/results_ha.png" width="760" alt="SABRE and HA on 26 benchmark circuits">
+
+| Column | Meaning |
+|---|---|
+| $n$ | number of logical qubits |
+| $g_{ori}$ | number of gates in the **ori**ginal circuit |
+| $g$ | number of added gates: 3 for a SWAP, 3 for a Bridge. Bold = better |
+| $t$ | runtime of all three passes, in seconds. 0 means less than 0.001 s |
+| bridges | how many Bridges HA uses |
+| $\Delta g$ | change of the added gates, HA against SABRE. Negative = HA is better |
+
+- **Large circuits:** HA adds 45,369 gates in total and SABRE 67,710, which is **33% less**. HA is better on all 14.
+- **Compared with the paper:** on the 12 large circuits in its Table 4, HA adds 34,455 gates here and 32,970 in the paper.
+- **Small circuits:** the result of 5 attempts depends on luck here. On average over many attempts, HA is slightly better than SABRE on all five.
+
+Runtimes: MacBook Air with Apple M4, Python 3.10 in a Linux virtual machine.
+
+## Results 2: total error on real chip data
+
+Fewer gates is not the whole story, so this comparison also looks at time and noise. 20 benchmark circuits on three IBM chips. The bars show the average change against SABRE over many random starts. **Below zero = HA is better.**
 
 ![SABRE against HA](images/results_compare.png)
 
@@ -122,23 +143,25 @@ pip install matplotlib pillow qiskit qiskit-aer
 cd ha
 python ha.py               # small demo: Figure 5 of the paper
 python animate.py          # makes the animation
-python compare_all.py      # the comparison with SABRE, about 15 minutes
+python evaluate.py         # results 1, less than 1 minute
+python compare_all.py      # results 2, about 15 minutes
 ```
 
-`ha.py` needs only the Python standard library and `../sabre/sabre.py`.
+`ha.py` and `evaluate.py` need only the Python standard library and the folder `../sabre`.
 
 | File | Content |
 |---|---|
 | `ha.py` | the algorithm |
 | `animate.py` | the animation above |
-| `compare_all.py` | the comparison, writes `results_compare.csv` |
+| `evaluate.py` | results 1, writes `results_ha.csv` |
+| `compare_all.py` | results 2, writes `results_compare.csv` |
 | `fidelity.py` | the noise model and the simulation |
 | `chips.json` | the data of the three chips |
 
 **Notes**
 - The paper does not say how the matrices are normalised. Here, each one is divided by the square root of the sum of its squared entries.
 - The second method of the paper for the initial mapping (HSA) is not included. Both methods here use the forward–backward–forward passes of SABRE.
-- In the public files `qft_10` and `qft_16`, the `rz` gates are on the wrong qubit, so all CNOTs cancel. The comparison uses corrected circuits.
+- In the public files `qft_10` and `qft_16`, the `rz` gates are on the wrong qubit, so all CNOTs cancel. Results 2 use corrected circuits. The number of added gates in results 1 is not affected.
 
 ## Citation
 
