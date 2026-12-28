@@ -18,6 +18,13 @@ This is an independent re-implementation, not the code of the authors.
 - A **Bridge** runs a CNOT between two qubits that are 2 links apart, with 4 CNOTs through the qubit in the middle. No qubit moves.
 - A SWAP and a Bridge both add 3 CNOTs.
 
+## The key improvement
+
+**HA looks at what a SWAP does to the later gates, and at which links it uses.**
+
+- **Bridge instead of a bad SWAP:** when the best SWAP would push the later gates apart, HA runs the blocked gate with a Bridge. On the 14 large circuits, HA adds 33% fewer gates than SABRE, with the number of links as the only distance.
+- **A distance that knows the noise:** the error and time tables lead the qubits over better links. On the small circuits, the total error is 25% lower than SABRE with the error table, and 13% lower without it.
+
 ## HA step by step
 
 ![HA on ibmq_valencia](images/ha_valencia.gif)

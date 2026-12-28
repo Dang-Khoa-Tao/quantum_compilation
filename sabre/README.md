@@ -10,6 +10,13 @@ This is an independent re-implementation, not the code of the authors.
 
 On a superconducting chip, a CNOT can only run on two physical qubits that share a link. A circuit usually has CNOTs between qubits that are far apart. SABRE inserts SWAP gates to bring them together, and tries to use as few SWAPs as possible, because each SWAP costs 3 extra CNOTs.
 
+## The key improvement
+
+**The circuit finds its own start mapping.** SABRE starts from a random mapping and routes the circuit forward, backward, and forward again. The mapping at the end of the backward pass fits the first gates of the circuit well, so it is a good start for the last pass.
+
+- **Where it helps:** on the 12 smaller circuits (*small*, *sim*, *qft*), the added gates fall from 888 after the first pass to 546 after all three passes (39% less).
+- **Where it does not help:** on the 14 *large* circuits, there is no gain in our test (64,527 and 67,710 added gates). A likely reason: a long circuit moves its qubits so often that the start is soon forgotten.
+
 ## SABRE step by step
 
 ![SABRE on IBM QX2](images/sabre_qx2.gif)
